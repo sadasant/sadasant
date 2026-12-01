@@ -5,7 +5,10 @@ I am an engineer. Practical and methodical. I like studying things deeply. Latel
 **Writing**
 
 - [Neural Programming](https://sadas.at/writing/neural-programming/): editing a small model's weights, with a [short film](https://youtu.be/eSVyjaV1f9E).
+- [How do you make an agent loop forever?](https://sadas.at/writing/how-do-you-make-an-agent-loop-forever/): from repeated file reads to verifiers, and an activation patch that makes a small model pause and ask.
+- [The Linux kernel as an agent harness](https://sadas.at/writing/linux-kernel-agent-harness/): two agents, one filesystem, and the kernel refusing, redirecting and negotiating their file access.
 - [Introducing the Librarian](https://sadas.at/writing/introducing-the-librarian/): a small model that keeps my website's writing.
+- [Computer Science is a Social Science](https://sadas.at/writing/computer-science-is-a-social-science/): objects, functions, and the shared meanings that make software more than its code.
 - [All essays](https://sadas.at/writing/) at sadas.at.
 
 **Current**
